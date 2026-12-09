@@ -131,3 +131,5 @@ For complete details on using the Cobra library, please read [The Cobra User Gui
 # License
 
 Cobra is released under the Apache 2.0 license. See [LICENSE.txt](LICENSE.txt)
+
+Shipped from a jira ticket by the Codity E2E 202612091631.
